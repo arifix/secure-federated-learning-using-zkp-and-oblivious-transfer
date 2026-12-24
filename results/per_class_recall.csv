@@ -1,0 +1,8 @@
+Model,N,S,V,F,Q
+Plain FedAvg,99.7,82.19,96.96,71.88,99.69
+FedAvg + ZKP,99.65,82.55,97.17,73.12,99.56
+FedAvg + ZKP + OT,99.57,82.73,97.44,71.25,99.75
+Plain FedAvg (attack),94.38,0.0,12.79,0.0,93.47
+FedAvg + ZKP (attack),99.7,81.83,96.75,70.0,99.44
+FedAvg + ZKP + OT (attack),99.62,82.91,97.1,71.25,99.69
+FedAvg + ZKP (within-bound attack),99.61,73.02,94.89,47.5,97.51

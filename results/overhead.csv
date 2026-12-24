@@ -1,0 +1,4 @@
+Model,Proof (s/client),Verify (s/client),Secure Aggregation (s/round),OT (ms/client),OT (KB/client),Communication (MB/client/round),Total Run (min)
+Plain FedAvg,0.0,0.0,0.0,0.0,0.0,0.35,2.62
+FedAvg + ZKP,1.33,0.92,0.41,0.0,0.0,1.96,7.03
+FedAvg + ZKP + OT,1.73,1.2,0.56,2.99,6.6,1.97,8.81

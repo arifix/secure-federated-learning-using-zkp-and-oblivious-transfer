@@ -1,0 +1,14 @@
+Case,Should Be,Accepted,Rejected,Failed Check
+honest update,accepted,10,0,-
+update just below the bound,accepted,10,0,-
+slightly over: fake norm,rejected,0,10,norm
+slightly over: negative range,rejected,0,10,range
+slightly over: swapped commitment,rejected,0,10,opening
+slightly over: wrap-around,rejected,0,10,wrap-around
+5x over: fake norm,rejected,0,10,norm
+5x over: negative range,rejected,0,10,range
+5x over: swapped commitment,rejected,0,10,opening
+5x over: wrap-around,rejected,0,10,wrap-around
+old proof in a new round,rejected,0,10,opening
+proof of another client,rejected,0,10,opening
+one response changed,rejected,0,10,opening

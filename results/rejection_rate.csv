@@ -1,0 +1,6 @@
+Model,Honest Updates,Honest Rejected,Malicious Updates,Malicious Rejected,Rejection Rate (%)
+FedAvg + ZKP,100,0,0,0,-
+FedAvg + ZKP + OT,100,0,0,0,-
+FedAvg + ZKP (attack),78,0,22,22,100.0
+FedAvg + ZKP + OT (attack),78,0,22,22,100.0
+FedAvg + ZKP (within-bound attack),78,0,22,0,0.0

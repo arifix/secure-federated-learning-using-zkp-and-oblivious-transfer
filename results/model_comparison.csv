@@ -1,0 +1,8 @@
+Model,Accuracy,Precision (Macro),Precision (Weighted),Recall (Macro),Recall (Weighted),F1 (Macro),F1 (Weighted),Last 5 Rounds F1 (Macro)
+Plain FedAvg,98.87,95.55,98.84,90.08,98.87,92.58,98.83,92.25
+FedAvg + ZKP,98.85,95.45,98.82,90.41,98.85,92.72,98.82,92.21
+FedAvg + ZKP + OT,98.81,95.23,98.78,90.15,98.81,92.45,98.78,92.34
+Plain FedAvg (attack),85.83,41.18,84.05,40.13,85.83,35.9,83.31,48.22
+FedAvg + ZKP (attack),98.82,95.18,98.78,89.55,98.82,92.11,98.78,91.87
+FedAvg + ZKP + OT (attack),98.83,95.66,98.8,90.11,98.83,92.61,98.8,91.97
+FedAvg + ZKP (within-bound attack),98.09,94.53,98.03,82.51,98.09,87.15,97.98,88.01
